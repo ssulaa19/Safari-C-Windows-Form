@@ -1,0 +1,11 @@
+C:\Diurno\DiseñoInterfaces\Repositorios\Safari\bin\Debug\Safari.exe.config
+C:\Diurno\DiseñoInterfaces\Repositorios\Safari\bin\Debug\Safari.exe
+C:\Diurno\DiseñoInterfaces\Repositorios\Safari\bin\Debug\Safari.pdb
+C:\Diurno\DiseñoInterfaces\Repositorios\Safari\obj\Debug\Safari.csproj.AssemblyReference.cache
+C:\Diurno\DiseñoInterfaces\Repositorios\Safari\obj\Debug\Safari.VentanaP.resources
+C:\Diurno\DiseñoInterfaces\Repositorios\Safari\obj\Debug\Safari.Properties.Resources.resources
+C:\Diurno\DiseñoInterfaces\Repositorios\Safari\obj\Debug\Safari.csproj.GenerateResource.cache
+C:\Diurno\DiseñoInterfaces\Repositorios\Safari\obj\Debug\Safari.csproj.CoreCompileInputs.cache
+C:\Diurno\DiseñoInterfaces\Repositorios\Safari\obj\Debug\Safari.exe
+C:\Diurno\DiseñoInterfaces\Repositorios\Safari\obj\Debug\Safari.pdb
+C:\Diurno\DiseñoInterfaces\Repositorios\Safari\obj\Debug\Safari.exe.config
